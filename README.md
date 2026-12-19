@@ -1,8 +1,9 @@
 # Disable Music In Pause Menu
 
-[![GitHub release](https://img.shields.io/github/v/release/emp0ry/Disable-Music-In-Pause-Menu?label=Latest%20Version)](https://github.com/emp0ry/Disable-Music-In-Pause-Menu/releases/latest)
-[![Compatibility](https://img.shields.io/badge/Compatibility-Repentance%20%7C%20Repentogon-blue)](https://github.com/emp0ry/Disable-Music-In-Pause-Menu)
-[![License](https://img.shields.io/github/license/emp0ry/Disable-Music-In-Pause-Menu)](LICENSE)
+[![GitHub release](https://shieldcn.dev/github/release/emp0ry/Disable-Music-In-Pause-Menu/stable.svg?size=xs&label=Latest%20Version&color=8b5cf6&split=true&labelColor=1f2937)](https://github.com/emp0ry/Disable-Music-In-Pause-Menu/releases/latest)
+[![Compatibility](https://shieldcn.dev/badge/Compatibility-Repentance_%7C_Repentogon-blue.svg?size=xs)](https://github.com/emp0ry/Disable-Music-In-Pause-Menu)
+[![License](https://shieldcn.dev/github/license/emp0ry/Disable-Music-In-Pause-Menu.svg?size=xs&label=License&color=8b5cf6&split=true&labelColor=1f2937)](LICENSE)
+![Views](https://shieldcn.dev/views/repo/emp0ry/Disable-Music-In-Pause-Menu.svg?size=xs&label=Views&color=2563eb&split=true&labelColor=1f2937)
 
 ## 📜 Description
 **Disable Music In Pause Menu** is a lightweight mod for *The Binding of Isaac: Repentance* that mutes the in-game music when you pause and restores it when you resume or return to the main menu. This mod requires **[Repentogon](https://repentogon.com/)** to function.
